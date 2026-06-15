@@ -1,0 +1,35 @@
+Event Registration Portal
+
+1. Problem Statement
+
+Managing event registrations manually is time-consuming and may lead to errors such as duplicate entries, data loss, and difficulty in tracking participants. An Event Registration Portal is needed to automate the registration process, store participant details securely, and provide easy event management for both users and administrators.
+
+2. Project Objectives
+
+- To provide an online platform for event registration.
+- To reduce manual paperwork and registration errors.
+- To maintain participant information securely.
+- To allow administrators to create and manage events easily.
+- To generate reports of registered participants efficiently.
+
+3. Module List
+
+1. User Registration Module
+2. User Login Module
+3. Event Management Module
+4. Event Registration Module
+5. Payment Module
+6. Admin Dashboard Module
+7. Report Generation Module
+
+4. Technology Used
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python or PHP
+- Database: MySQL
+- Development Tool: Visual Studio Code
+- Server: XAMPP/WAMP
+
+5. Expected Output
+
+The system will allow users to register and log in, view available events, and register for events online. Administrators can create, update, and delete events, manage participant details, and generate reports. The portal will provide a simple, secure, and efficient event management system.
